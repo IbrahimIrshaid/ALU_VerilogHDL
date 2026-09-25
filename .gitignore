@@ -1,0 +1,8 @@
+work/
+transcript
+*.wlf
+*.vcd
+db/
+incremental_db/
+output_files/
+*.bak
